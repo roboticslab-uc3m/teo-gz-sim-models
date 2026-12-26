@@ -18,14 +18,14 @@
     <!-- TRUNK -->
 
     <include merge="true">
-      <pose>0 0 0.1932 0 -0 0</pose>
+      <pose relative_to="RootWaist_links">0 0 0.1932 0 0 0</pose>
       <uri>model://teo/parts/trunk.sdf</uri>
     </include>
 
     <!-- HEAD -->
 
     <include merge="true">
-      <pose>0 0 0.6282 0 -0 0</pose>
+      <pose relative_to="FrontalTrunk_link">0 0 0.435 0 0 0</pose>
       <uri>model://teo/parts/head.sdf</uri>
     </include>
 
@@ -37,7 +37,7 @@
     <!-- RIGHT ARM -->
 
     <include merge="true">
-      <pose>0 -0.26292 0.4982 0 -0 0</pose>
+      <pose relative_to="FrontalTrunk_link">0 -0.26292 0.305 0 0 0</pose>
       <uri>model://teo/parts/rightArm.sdf</uri>
     </include>
 
@@ -49,7 +49,7 @@
     <!-- LEFT ARM -->
 
     <include merge="true">
-      <pose>0 0.26292 0.4982 0 -0 0</pose>
+      <pose relative_to="FrontalTrunk_link">0 0.26292 0.305 0 0 0</pose>
       <uri>model://teo/parts/leftArm.sdf</uri>
     </include>
 
@@ -61,7 +61,7 @@
     <!-- RIGHT LEG -->
 
     <include merge="true">
-      <pose>0 -0.146 0 0 -0 0</pose>
+      <pose relative_to="RootWaist_links">0 -0.146 0 0 0 0</pose>
       <uri>model://teo/parts/rightLeg.sdf</uri>
     </include>
 
@@ -73,7 +73,7 @@
     <!-- LEFT LEG -->
 
     <include merge="true">
-      <pose>0 0.146 0 0 -0 0</pose>
+      <pose relative_to="RootWaist_links">0 0.146 0 0 0 0</pose>
       <uri>model://teo/parts/leftLeg.sdf</uri>
     </include>
 

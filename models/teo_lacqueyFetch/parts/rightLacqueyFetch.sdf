@@ -61,7 +61,7 @@
 
     <!-- Dedo pulgar (thumb): falange proximal (00) -->
     <link name="RightThumbProximal_link">
-      <pose>0.027472302 0 -0.164588951 0 -0 0</pose>
+      <pose relative_to="RightWrist_link">0.027472302 0 -0.164588951 0 0 0</pose>
       <inertial>
         <pose>0.012547 0.000009 -0.020977 0 -0 0</pose>
         <mass>0.018092</mass>
@@ -135,7 +135,7 @@
 
     <!-- Dedo pulgar (thumb): falange distal (00) -->
     <link name="RightThumbDistal_link">
-      <pose>0.054472302 0 -0.211588951 0 -0 0</pose>
+      <pose relative_to="RightThumbProximal_link">0.027 0 -0.047 0 0 0</pose>
       <inertial>
         <pose>0.006817 0 -0.017343 0 -0 0</pose>
         <mass>0.01234</mass>
@@ -208,7 +208,7 @@
 
     <!-- Dedo indice: falange proximal (01) -->
     <link name="ExternalRightFingerProximal_link">
-      <pose>-0.02852741 -0.02010339 -0.164409358 0 0 -3.14159265359</pose>
+      <pose relative_to="RightWrist_link">-0.02852741 -0.02010339 -0.164409358 0 0 3.14159265359</pose>
       <inertial>
         <pose>0.012547 0.000009 -0.020977 0 -0 0</pose>
         <mass>0.018092</mass>
@@ -282,7 +282,7 @@
 
     <!-- Dedo indice: falange distal (01) -->
     <link name="ExternalRightFingerDistal_link">
-      <pose>-0.05552741 -0.02010339 -0.211409358 0 -0 -3.14159265359</pose>
+      <pose relative_to="ExternalRightFingerProximal_link">0.027 0 -0.047 0 0 0</pose>
       <inertial>
         <pose>0.006817 0 -0.017343 0 -0 0</pose>
         <mass>0.01234</mass>
@@ -355,7 +355,7 @@
 
     <!-- Dedo medio: falange proximal (02) -->
     <link name="InternalRightFingerProximal_link">
-      <pose>-0.02852741 0.02010339 -0.164409358 0 0 -3.14159265359</pose>
+      <pose relative_to="RightWrist_link">-0.02852741 0.02010339 -0.164409358 0 0 3.14159265359</pose>
       <inertial>
         <pose>0.012547 0.000009 -0.020977 0 -0 0</pose>
         <mass>0.018092</mass>
@@ -429,7 +429,7 @@
 
     <!-- Dedo medio: falange distal (01) -->
     <link name="InternalRightFingerDistal_link">
-      <pose>-0.05552741 0.02010339 -0.211409358 0 -0 -3.14159265359</pose>
+      <pose relative_to="InternalRightFingerProximal_link">0.027 0 -0.047 0 0 0</pose>
       <inertial>
         <pose>0.006817 0 -0.017343 0 -0 0</pose>
         <mass>0.01234</mass>

@@ -5,7 +5,7 @@
     <link name="FrontalRightShoulder_link_adapter"/>
 
     <link name="FrontalRightShoulder_link">
-      <pose>0 0 0 0 -0 0</pose>
+      <pose relative_to="FrontalRightShoulder_link_adapter">0 0 0 0 0 0</pose>
       <inertial>
         <pose>-0.002267 -0.056164 0.008456 0 -0 0</pose>
         <mass>2</mass>
@@ -56,7 +56,7 @@
     </joint>
 
     <link name="SagittalRightShoulder_link">
-      <pose>0 -0.084 0 0 -0 0</pose>
+      <pose relative_to="FrontalRightShoulder_link">0 -0.084 0 0 0 0</pose>
       <inertial>
         <pose>-0.008472 -0.004826 -0.027321 0 -0 0</pose>
         <mass>1</mass>
@@ -107,7 +107,7 @@
     </joint>
 
     <link name="AxialRightShoulder_link">
-      <pose>0 -0.084 -0.329 0 -0 0</pose>
+      <pose relative_to="SagittalRightShoulder_link">0 0 -0.329 0 0 0</pose>
       <inertial>
         <pose>0.000347 0.000245 0.107382 0 -0 0</pose>
         <mass>1</mass>
@@ -158,7 +158,7 @@
     </joint>
 
     <link name="FrontalRightElbow_link">
-      <pose>0 -0.084 -0.329 0 -0 0</pose>
+      <pose relative_to="AxialRightShoulder_link">0 0 0 0 0 0</pose>
       <inertial>
         <pose>0.000237 -0.00004 -0.04998 0 -0 0</pose>
         <mass>1</mass>
@@ -209,7 +209,7 @@
     </joint>
 
     <link name="AxialRightWrist_link">
-      <pose>0 -0.084 -0.531 0 -0 0</pose>
+      <pose relative_to="FrontalRightElbow_link">0 0 -0.202 0 0 0</pose>
       <inertial>
         <pose>-0.001151 0.000603 0.02464 0 -0 0</pose>
         <mass>0.63149</mass>
@@ -260,7 +260,7 @@
     </joint>
 
     <link name="FrontalRightWrist_link">
-      <pose>0 -0.084 -0.531 0 -0 0</pose>
+      <pose relative_to="AxialRightWrist_link">0 0 0 0 0 0</pose>
       <inertial>
         <pose>-0.002314 0.00007 -0.108635 0 -0 0</pose>
         <mass>0.72</mass>
@@ -315,7 +315,7 @@
     </joint>
 
     <link name="RightSensorPlate_link">
-      <pose>0 -0.084 -0.63401 0 -0 0</pose>
+      <pose relative_to="FrontalRightWrist_link">0 0 -0.10301 0 0 0</pose>
       <inertial>
         <mass>0.001</mass> <!-- can"t be zero! -->
       </inertial>

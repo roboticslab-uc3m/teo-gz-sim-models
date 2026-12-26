@@ -5,7 +5,7 @@
     <link name="AxialNeck_link_adapter"/>
 
     <link name="AxialNeck_link">
-      <pose>0 0 0 0 -0 0</pose>
+      <pose relative_to="AxialNeck_link_adapter">0 0 0 0 0 0</pose>
       <inertial>
         <pose>0.000302 0.000193 -0.0452 0 -0 0</pose>
         <mass>1</mass>
@@ -56,7 +56,7 @@
     </joint>
 
     <link name="FrontalNeck_link">
-      <pose>0 0 0.0325 0 -0 0</pose>
+      <pose relative_to="AxialNeck_link">0 0 0.0325 0 0 0</pose>
       <inertial>
         <pose>-0.002729 -0.000086 0.067027 0 -0 0</pose>
         <mass>2</mass>

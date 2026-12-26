@@ -5,7 +5,7 @@
     <link name="AxialLeftHip_link_adapter"/>
 
     <link name="AxialLeftHip_link">
-      <pose>0 0 0 0 -0 0</pose>
+      <pose relative_to="AxialLeftHip_link_adapter">0 0 0 0 0 0</pose>
       <inertial>
         <pose>0.000089 -0.000389 -0.065985 0 -0 0</pose>
         <mass>0.84945</mass>
@@ -56,7 +56,7 @@
     </joint>
 
     <link name="SagittalLeftHip_link">
-      <pose>0 0 -0.092 0 -0 0</pose>
+      <pose relative_to="AxialLeftHip_link">0 0 -0.092 0 0 0</pose>
       <inertial>
         <pose>-0.00011 -0.000988 0.000214 0 -0 0</pose>
         <mass>1.45459</mass>
@@ -107,7 +107,7 @@
     </joint>
 
     <link name="FrontalLeftHip_link">
-      <pose>0 0 -0.092 0 -0 0</pose>
+      <pose relative_to="SagittalLeftHip_link">0 0 0 0 0 0</pose>
       <inertial>
         <pose>-0.010862 -0.000006 -0.161205 0 -0 0</pose>
         <mass>1.89152</mass>
@@ -158,7 +158,7 @@
     </joint>
 
     <link name="FrontalLeftKnee_link">
-      <pose>0 0 -0.422 0 -0 0</pose>
+      <pose relative_to="FrontalLeftHip_link">0 0 -0.33 0 0 0</pose>
       <inertial>
         <pose>-0.006614 -0.000411 -0.146413 0 -0 0</pose>
         <mass>1.94824</mass>
@@ -209,7 +209,7 @@
     </joint>
 
     <link name="FrontalLeftAnkle_link">
-      <pose>0 -0.0175 -0.722 0 -0 0</pose>
+      <pose relative_to="FrontalLeftKnee_link">0 -0.0175 -0.3 0 0 0</pose>
       <inertial>
         <pose>0.001999 0.013793 0.000035 0 -0 0</pose>
         <mass>1.50359</mass>
@@ -260,7 +260,7 @@
     </joint>
 
     <link name="SagittalLeftAnkle_link">
-      <pose>0 -0.0175 -0.722 0 -0 0</pose>
+      <pose relative_to="FrontalLeftAnkle_link">0 0 0 0 0 0</pose>
       <inertial>
         <pose>0.010136 -0.000799 -0.0669 0 -0 0</pose>
         <mass>2.1334</mass>
@@ -311,7 +311,7 @@
     </joint>
 
     <link name="SagittalLeftFoot_link">
-      <pose>0 -0.0175 -0.722 0 -0 0</pose>
+      <pose relative_to="SagittalLeftAnkle_link">0 0 0 0 0 0</pose>
       <inertial>
         <pose>0.010136 -0.000799 -0.0669 0 -0 0</pose>
         <mass>1.0</mass>

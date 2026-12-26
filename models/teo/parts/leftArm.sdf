@@ -5,7 +5,7 @@
     <link name="FrontalLeftShoulder_link_adapter"/>
 
     <link name="FrontalLeftShoulder_link">
-      <pose>0 0 0 0 -0 0</pose>
+      <pose relative_to="FrontalLeftShoulder_link_adapter">0 0 0 0 0 0</pose>
       <inertial>
         <pose>-0.002272 0.056186 0.008165 0 -0 0</pose>
         <mass>2</mass>
@@ -56,7 +56,7 @@
     </joint>
 
     <link name="SagittalLeftShoulder_link">
-      <pose>0 0.084 0 0 -0 0</pose>
+      <pose relative_to="FrontalLeftShoulder_link">0 0.084 0 0 0 0</pose>
       <inertial>
         <pose>-0.008047 0.004937 -0.027619 0 -0 0</pose>
         <mass>1</mass>
@@ -107,7 +107,7 @@
     </joint>
 
     <link name="AxialLeftShoulder_link">
-      <pose>0 0.084 -0.329 0 -0 0</pose>
+      <pose relative_to="SagittalLeftShoulder_link">0 0 -0.329 0 0 0</pose>
       <inertial>
         <pose>-0.000172 0.000249 0.100649 0 -0 0</pose>
         <!--<mass>1</mass>
@@ -158,7 +158,7 @@
     </joint>
 
     <link name="FrontalLeftElbow_link">
-      <pose>0 0.084 -0.329 0 -0 0</pose>
+      <pose relative_to="AxialLeftShoulder_link">0 0 0 0 0 0</pose>
       <inertial>
         <pose>0.000287 -0.000116 -0.053185 0 -0 0</pose>
         <mass>1</mass>
@@ -209,7 +209,7 @@
     </joint>
 
     <link name="AxialLeftWrist_link">
-      <pose>0 0.084 -0.531 0 -0 0</pose>
+      <pose relative_to="FrontalLeftElbow_link">0 0 -0.202 0 0 0</pose>
       <inertial>
         <pose>-0.001151 0.000603 0.02464 0 -0 0</pose>
         <mass>0.63149</mass>
@@ -260,7 +260,7 @@
     </joint>
 
     <link name="FrontalLeftWrist_link">
-      <pose>0 0.084 -0.531 0 -0 0</pose>
+      <pose relative_to="AxialLeftWrist_link">0 0 0 0 0 0</pose>
       <inertial>
         <pose>-0.002314 0.00007 -0.108635 0 -0 0</pose>
         <mass>0.72</mass>
@@ -315,7 +315,7 @@
     </joint>
 
     <link name="LeftSensorPlate_link">
-      <pose>0 0.084 -0.63401 0 -0 0</pose>
+      <pose relative_to="FrontalLeftWrist_link">0 0 -0.10301 0 0 0</pose>
       <inertial>
         <mass>0.001</mass> <!-- can"t be zero! -->
       </inertial>

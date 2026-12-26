@@ -5,7 +5,7 @@
     <link name="AxialTrunk_link_adapter"/>
 
     <link name="AxialTrunk_link">
-      <pose>0 0 0 0 -0 0</pose>
+      <pose relative_to="AxialTrunk_link_adapter">0 0 0 0 0 0</pose>
       <inertial>
         <pose>-0.002235 -0.000979 -0.018814 0 -0 0</pose>
         <mass>1</mass>
@@ -56,7 +56,7 @@
     </joint>
 
     <link name="FrontalTrunk_link">
-      <pose>0 0 0 0 -0 0</pose>
+      <pose relative_to="AxialTrunk_link">0 0 0 0 0 0</pose>
       <inertial>
         <pose>0.032985 -0.007876 0.220667 0 -0 0</pose>
         <mass>14.23545</mass>
